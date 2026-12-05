@@ -1,0 +1,26 @@
+.env.docker
+backups/
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Docker environment
+.env.docker
+
+# Database backups
+backups/
+
+# Git
+.git/
+# Backup and temporary files
+*.bak
+*.bak2
+*.before-*
+*backup*
